@@ -1,70 +1,80 @@
-# Getting Started with Create React App
+# Simhasth Portal
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+> A vibrant, responsive React portal for Ujjain pilgrimage tourism, featuring Mahakaleshwar, Kumbh Mela, temple details, and devotional video experiences.
 
-## Available Scripts
+## 🌟 Project Summary
 
-In the project directory, you can run:
+`Simhasth Portal` is a React-based web application that presents the spiritual attractions of Ujjain in an engaging way. The app includes:
 
-### `npm start`
+- Temple highlights with descriptions and images
+- A responsive carousel for festival visuals
+- Mahakal Sawari and Bhasma Aarti embedded videos
+- Easy navigation across Home, About, Contact, and temple pages
+- Mobile-friendly layout with Bootstrap styling
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## ⚙️ Built With
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- React 19
+- Bootstrap 5
+- React Router DOM
+- React Responsive Carousel
+- Axios
+- SweetAlert
 
-### `npm test`
+## 📂 Project Structure
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- `public/` — static assets, images, videos, and HTML template
+- `src/` — React app source code
+- `src/pages/` — page components like `Home`, `About`, `Contact`, `Ujjain`, and `Mahakaleshwar`
+- `src/components/` — reusable UI components such as `TempleCard`
+- `package.json` — dependencies and scripts
 
-### `npm run build`
+## 🚀 Getting Started
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### 1. Clone the repository
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+```bash
+git clone https://github.com/shivani-1508444/simhastha-website.git
+cd singhasth2028
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### 2. Install dependencies
 
-### `npm run eject`
+```bash
+npm install
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### 3. Run locally
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```bash
+npm start
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Open `http://localhost:3000` in your browser.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 🧪 Available Scripts
 
-## Learn More
+- `npm start` — Start development server
+- `npm test` — Run tests
+- `npm run build` — Create production build
+- `npm run eject` — Eject CRA configuration (one-way)
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 📦 Deployment
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Build the optimized production bundle with:
 
-### Code Splitting
+```bash
+npm run build
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Deploy the contents of the `build/` folder to any static host like GitHub Pages, Netlify, or Vercel.
 
-### Analyzing the Bundle Size
+## 💡 Notes
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+- Place image assets in `public/images/`
+- Place video files in `public/videos/`
+- Use the `src/pages` folder to add more pilgrim destinations
 
-### Making a Progressive Web App
+## 🙏 Thank You
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+This portal is built to highlight the cultural and spiritual importance of Ujjain. Feel free to customize it with more temples, videos, and devotional content.
