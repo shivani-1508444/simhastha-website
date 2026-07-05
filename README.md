@@ -1,80 +1,134 @@
 # Simhasth Portal
 
-> A vibrant, responsive React portal for Ujjain pilgrimage tourism, featuring Mahakaleshwar, Kumbh Mela, temple details, and devotional video experiences.
+[![Vercel](https://img.shields.io/badge/Deploy-Vercel-black?style=for-the-badge&logo=vercel)](https://singhasth2028.vercel.app)
+[![React](https://img.shields.io/badge/React-19.1.0-blue?style=for-the-badge&logo=react)](https://reactjs.org)
+[![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3.6-purple?style=for-the-badge&logo=bootstrap)](https://getbootstrap.com)
 
-## 🌟 Project Summary
+> A colorful, responsive React portal showcasing Ujjain pilgrimage tourism, Mahakaleshwar, Kumbh Mela, temple tours, and devotional experiences.
 
-`Simhasth Portal` is a React-based web application that presents the spiritual attractions of Ujjain in an engaging way. The app includes:
+---
 
-- Temple highlights with descriptions and images
-- A responsive carousel for festival visuals
-- Mahakal Sawari and Bhasma Aarti embedded videos
-- Easy navigation across Home, About, Contact, and temple pages
-- Mobile-friendly layout with Bootstrap styling
+## 🌟 Features
 
-## ⚙️ Built With
+- 🎑 Beautiful home page with a responsive image carousel
+- 🛕 Temple highlights and detailed cards for Ujjain attractions
+- 🎥 Embedded Mahakal Sawari and Bhasma Aarti videos
+- 📱 Fully responsive layout for desktop and mobile devices
+- 🌐 Smooth navigation between Home, About, Contact, Temple, and special pages
+- 💬 Feedback form with interactive SweetAlert confirmation
+
+---
+
+## 🎨 Why This Project
+
+`Simhasth Portal` is built for devotees and tourists who want a quick, attractive guide to Ujjain's spiritual sites. It is designed to combine:
+
+- devotional storytelling
+- visual pilgrimage content
+- travel-ready temple information
+- festival highlights and cultural context
+
+---
+
+## 🧩 Tech Stack
 
 - React 19
-- Bootstrap 5
 - React Router DOM
+- Bootstrap 5
 - React Responsive Carousel
 - Axios
 - SweetAlert
 
-## 📂 Project Structure
+---
 
-- `public/` — static assets, images, videos, and HTML template
-- `src/` — React app source code
-- `src/pages/` — page components like `Home`, `About`, `Contact`, `Ujjain`, and `Mahakaleshwar`
-- `src/components/` — reusable UI components such as `TempleCard`
-- `package.json` — dependencies and scripts
+## 📁 Project Structure
 
-## 🚀 Getting Started
+```text
+singhasth2028/
+├── public/               # static assets, images, videos, HTML
+├── src/                  # React source files
+│   ├── components/       # reusable UI components
+│   ├── context/          # language/context providers
+│   ├── pages/            # page components
+│   └── App.js            # application routes and layout
+├── package.json          # project dependencies and scripts
+└── README.md             # project overview and instructions
+```
 
-### 1. Clone the repository
+---
+
+## 🚀 Quick Start
+
+1. Clone the repo:
 
 ```bash
 git clone https://github.com/shivani-1508444/simhastha-website.git
 cd singhasth2028
 ```
 
-### 2. Install dependencies
+2. Install packages:
 
 ```bash
 npm install
 ```
 
-### 3. Run locally
+3. Run the app:
 
 ```bash
 npm start
 ```
 
-Open `http://localhost:3000` in your browser.
+4. Open in browser:
+
+```text
+http://localhost:3000
+```
+
+---
 
 ## 🧪 Available Scripts
 
-- `npm start` — Start development server
-- `npm test` — Run tests
-- `npm run build` — Create production build
-- `npm run eject` — Eject CRA configuration (one-way)
+| Command | What it does |
+| --- | --- |
+| `npm start` | Start the development server |
+| `npm test` | Run test suite |
+| `npm run build` | Create production-ready build |
+| `npm run eject` | Eject Create React App configuration |
+
+---
 
 ## 📦 Deployment
 
-Build the optimized production bundle with:
+To build the app for production:
 
 ```bash
 npm run build
 ```
 
-Deploy the contents of the `build/` folder to any static host like GitHub Pages, Netlify, or Vercel.
+Deploy the `build/` folder to a static host such as Vercel, Netlify, or GitHub Pages.
 
-## 💡 Notes
+**Live demo:** https://singhasth2028.vercel.app
 
-- Place image assets in `public/images/`
-- Place video files in `public/videos/`
-- Use the `src/pages` folder to add more pilgrim destinations
+---
+
+## 💡 Tips for Customization
+
+- Add more temples in `src/pages/Home.js` and `src/components/TempleCard.js`
+- Keep devotional videos in `public/videos/`
+- Update images in `public/images/`
+- Add a custom homepage title in `public/index.html`
+
+---
+
+## 📌 Notes
+
+- `package.json` controls scripts and dependencies
+- `public/` is where static media is served from
+- `src/pages/` contains the main page layout and content
+- `src/components/` stores reusable UI blocks
+
+---
 
 ## 🙏 Thank You
 
-This portal is built to highlight the cultural and spiritual importance of Ujjain. Feel free to customize it with more temples, videos, and devotional content.
+This portal is built to share the devotion, history, and festival spirit of Ujjain. Customize it further for a richer pilgrimage experience.
